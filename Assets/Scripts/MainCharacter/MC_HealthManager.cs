@@ -5,6 +5,12 @@ public class MC_HealthManager : MonoBehaviour
     private float health;
     private MC_StatisticsManager statisticsManager;
 
+    private void Awake()
+    {
+        // Test
+        health = 150f;
+    }
+
     public float Health
     {
         get
@@ -26,6 +32,13 @@ public class MC_HealthManager : MonoBehaviour
                 health = value;
             }
         }
+    }
+
+    public void TakeDamage(float value)
+    {
+        // Add damage modifiers
+        float finalDamage = value;
+        Health -= finalDamage;
     }
 
     private void Die()

@@ -5,6 +5,12 @@ public class MC_EnergyManager : MonoBehaviour
     private float energy;
     private MC_StatisticsManager statisticsManager;
 
+    private void Awake()
+    {
+        // Test
+        energy = 67f;
+    }
+
     public float Energy
     {
         get

@@ -4,6 +4,13 @@ public class MC_StatisticsManager : MonoBehaviour
 {
     private float maxHealth, maxEnergy;
 
+    private void Awake()
+    {
+        // Test
+        maxHealth = 300f;
+        maxEnergy = 100f;
+    }
+
     public float MaxHealth
     {
         get
